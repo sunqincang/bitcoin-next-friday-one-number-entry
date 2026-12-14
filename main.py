@@ -4,10 +4,10 @@ import os
 # price, with one concrete flow reason behind it. Checked against the
 # market on December 13, 2026: Bitcoin was trading near $48,400, up
 # about 10% over seven days after rebounding from a low near $45,600.
-line = "Bitcoin closes Friday, December 18 at $50,250, as spot ETFs took in $571M net in the week to December 12, ending a six-week $7.78B outflow run."
+line = "Bitcoin closes Friday, December 18 at $50,250, as spot ETFs took in $571M net in the week to December 11, ending a six-week $7.78B outflow run."
 
 # The reason is flows, not mood: US spot Bitcoin ETFs took in $571M net
-# in the week to December 12, their first positive week since late
+# in the week to December 11, their first positive week since late
 # October, ending a six-week outflow run that drained $7.78B. The call
 # is a modest continuation of the rebound, just above the $50,000 level.
 # Note the honest caveat, kept out of the 160-character entry: the buying
